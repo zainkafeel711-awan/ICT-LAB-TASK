@@ -1,1 +1,132 @@
+<div align="center">
 
+# 🎓 ICT Lab: PowerPoint Presentation
+
+### *My School / My College*
+
+![University](https://img.shields.io/badge/University-AJKU-0B3D6B?style=for-the-badge)
+![Department](https://img.shields.io/badge/Department-Software%20Engineering-1F6F5F?style=for-the-badge)
+![Semester](https://img.shields.io/badge/Semester-First-D98E04?style=for-the-badge)
+![Tool](https://img.shields.io/badge/Made%20with-PowerPoint-C43E1C?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-2EA44F?style=for-the-badge)
+
+**ICT Lab for Software Engineering | Q1: PowerPoint Slides Making**
+
+</div>
+
+---
+
+## 📑 Table of Contents
+
+- [👤 Student Information](#-student-information)
+- [📖 About the Project](#-about-the-project)
+- [✅ Assignment Requirements](#-assignment-requirements)
+- [🖼️ Slide Overview](#️-slide-overview)
+- [✨ Features Used](#-features-used)
+- [📂 Repository Structure](#-repository-structure)
+- [▶️ How to View](#️-how-to-view)
+- [🎯 Learning Outcome](#-learning-outcome)
+- [📬 Submission](#-submission)
+
+---
+
+## 👤 Student Information
+
+| | |
+|---|---|
+| 🧑‍🎓 **Name** | Zain ul Abideen |
+| 🆔 **Roll No** | 26-SE-09 |
+| 🏛️ **Department** | Software Engineering |
+| 🎓 **University** | AJKU (University of Azad Jammu and Kashmir) |
+| 📚 **Semester** | First Semester |
+| 💻 **Course** | ICT Lab for Software Engineering |
+
+---
+
+## 📖 About the Project
+
+This repository contains my first-semester ICT Lab assignment, **Q1: PowerPoint Slides Making**.
+
+The task was to create a professional PowerPoint presentation on the topic **"My School / My College"** using the basic operations of Microsoft PowerPoint.
+
+---
+
+## ✅ Assignment Requirements
+
+- [x] 🖥️ Title Slide
+- [x] 👤 Introduction
+- [x] 🏫 Facilities
+- [x] 📘 Subjects
+- [x] 🌟 Activities
+- [x] 🎨 Conclusion
+- [x] 🎬 Different layouts, themes, fonts, colors, pictures, shapes and slide transitions
+
+---
+
+## 🖼️ Slide Overview
+
+| # | Slide | What It Covers |
+|:-:|-------|----------------|
+| 1 | 🖥️ **Title Slide** | Topic, my name, roll number and department |
+| 2 | 👤 **Introduction** | A short introduction to my school/college |
+| 3 | 🏫 **Facilities** | Classrooms, labs, library, playground and more |
+| 4 | 📘 **Subjects** | The subjects taught |
+| 5 | 🌟 **Activities** | Sports, events and co-curricular activities |
+| 6 | 🎨 **Conclusion** | Summary and closing thoughts |
+
+---
+
+## ✨ Features Used
+
+| 🎨 Design | 🎬 Motion | 🧩 Content |
+|-----------|-----------|------------|
+| Custom theme and colors | Slide transitions | Pictures |
+| Different fonts and sizes | Animations | Shapes |
+| Different slide layouts | | Bulleted points |
+
+---
+
+## 📂 Repository Structure
+
+```text
+📦 ICT-Lab-PowerPoint
+ ┣ 📊 [your-file-name].pptx   → The presentation
+ ┗ 📄 README.md               → Project documentation
+```
+
+---
+
+## ▶️ How to View
+
+1. ⬇️ Open the `.pptx` file in this repository and click **Download raw file**.
+2. 📂 Open it in **Microsoft PowerPoint**.
+3. ▶️ Press **F5** to start the slideshow so the transitions and animations play.
+
+> 💡 **Tip:** Animations and transitions only play in Slide Show mode, not in normal editing view.
+
+---
+
+## 🎯 Learning Outcome
+
+Develop proficiency in Microsoft PowerPoint through structured presentation design, with original content and professional formatting.
+
+---
+
+## 📬 Submission
+
+| | |
+|---|---|
+| 📤 **Submitted to** | ICT Lab Portal |
+| ⏰ **Deadline** | 12.12.26 |
+
+---
+
+<div align="center">
+
+⭐ *If you found this helpful, give this repository a star!* ⭐
+
+**Department of Software Engineering • AJKU • First Semester Lab Assignment 2026**
+
+Made with ❤️ by **Zain ul Abideen**
+
+</div>
